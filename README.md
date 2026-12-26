@@ -41,6 +41,7 @@ PCB layout and routing using KiCad.
 ![PCB Fabrication](images/Toner_Transfer.jpg)
 ![PCB Fabrication](images/Etching.jpg)
 ![PCB Fabrication](images/Soldering.jpg)
+![PCB Fabrication](images/Soldering.jpg)
 
 PCB fabrication, drilling and soldering.
 
