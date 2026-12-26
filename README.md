@@ -2,7 +2,7 @@
 
 **A DIY digital frequency counter designed, developed and fabricated using discrete logic ICs and timer circuits.**
 
-![Final Project](images/Final_PCB.jpg)
+![Final Project](images/Frequency_counter_working.jpg)
 
 ## Overview
 
@@ -32,22 +32,23 @@ Initial circuit development and testing.
 
 ### 2. PCB Design
 
-![PCB Design](images/PCB_layout.jpg)
+![PCB Design](images/PCB_layout.png)
 
 PCB layout and routing using KiCad.
 
 ### 3. PCB Fabrication
 
-![PCB Fabrication](images/Toner_Transfer.jpg)
-![PCB Fabrication](images/Etching.jpg)
-![PCB Fabrication](images/Soldering.jpg)
-![PCB Fabrication](images/Soldering.jpg)
+![PCB Fabrication](images/Toner_Transfer.png)
+![PCB Fabrication](images/Etching.png)
+![PCB Fabrication](images/Soldering.png)
+![PCB Fabrication](images/Drilling.png)
 
 PCB fabrication, drilling and soldering.
 
 ### 4. Final Assembly
 
 ![Final Build](images/Final_PCB.jpg)
+![Final Build](images/Back_Side_of_the_board.jpg)
 
 The completed frequency counter.
 
